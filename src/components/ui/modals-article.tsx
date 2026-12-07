@@ -212,7 +212,7 @@ export function ArticlePage() {
             <div className="mt-10 pt-4">
               <button
                 type="button"
-                onClick={() => navigate("/po")}
+                onClick={() => navigate("/po-closed")}
                 className="group flex w-full items-center justify-between border border-white/20 px-6 py-4 text-[9px] font-medium tracking-[0.25em] text-white transition-all duration-500 hover:border-white hover:bg-white hover:text-black"
               >
                 <span>ORDER NOW</span>

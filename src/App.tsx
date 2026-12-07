@@ -7,6 +7,7 @@ import InteractiveCursor from "./components/cursor";
 import { TextFlippingBoardDemo } from "./components/text-flipping";
 import POForm from "./components/form";
 import { ArticlePage } from "./components/ui/modals-article";
+import POClosedPage from "./components/po-closed";
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
@@ -17,6 +18,7 @@ function App() {
   const [loading, setLoading] = useState(true);
   const isDirectSubPage =
     window.location.pathname === "/po" ||
+    window.location.pathname === "/po-closed" ||
     window.location.pathname.startsWith("/collection");
 
   useEffect(() => {
@@ -95,6 +97,12 @@ function App() {
               <Route
                 path="/collection/:id"
                 element={<ArticlePage />}
+              />
+
+              {/* PO CLOSED NOTICE */}
+              <Route
+                path="/po-closed"
+                element={<POClosedPage />}
               />
 
               {/* PO FORM */}
